@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block content %}
+  <h1>{{ site_name }}</h1>
+  <p class="muted">Explora nuestros recursos. Usa el buscador para filtrar.</p>
+  <div class="grid">
+  {% for page in pages %}
+    {% if not query or query|lower in page.title|lower %}
+      <a class="card" href="{{ page.href }}">
+        <h2>{{ page.title }}</h2>
+        <p>{{ page.description }}</p>
+      </a>
+    {% endif %}
+  {% endfor %}
+  </div>
+{% endblock %}

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{{ title }} — {{ site_name }}</title>
+    <meta name="description" content="{{ description|e }}" />
+    <link rel="stylesheet" href="{{ relroot }}assets/style.css" />
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="{{ title }} — {{ site_name }}">
+    <meta property="og:description" content="{{ description|e }}">
+    <meta property="og:url" content="{{ base_url.rstrip('/') ~ current_path }}">
+    <meta property="og:site_name" content="{{ site_name }}">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "{{ title|e }}",
+      "datePublished": "{{ published_iso }}",
+      "author": { "@type": "Organization", "name": "{{ site_name|e }}" },
+      "publisher": { "@type": "Organization", "name": "{{ site_name|e }}" },
+      "description": "{{ description|e }}",
+      "mainEntityOfPage": "{{ base_url.rstrip('/') ~ current_path }}"
+    }
+    </script>
+  </head>
+  <body>
+    <header class="wrap header">
+      <a class="brand" href="{{ relroot }}index.html">{{ site_name }}</a>
+      <form class="search" action="{{ relroot }}index.html" method="get">
+        <input type="text" name="q" placeholder="Buscar..." value="{{ query or '' }}"/>
+      </form>
+    </header>
+
+    <main class="wrap">
+      {% include "partials/ads.html" %}
+      {% block content %}{% endblock %}
+    </main>
+
+    <footer class="wrap footer">
+      <p>© {{ now.year }} {{ site_name }} — Sitio generado programáticamente.</p>
+    </footer>
+  </body>
+</html>

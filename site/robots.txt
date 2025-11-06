@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pintocristian906-bot.github.io/glowing-guacamole/sitemap.xml

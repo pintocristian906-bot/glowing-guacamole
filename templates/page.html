@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+{% block content %}
+  <article class="article">
+    <h1>{{ title }}</h1>
+    <p class="muted">{{ published_human }}</p>
+
+    <section>
+      <h2>¿Qué es {{ core }}?</h2>
+      <p>{{ core }} explicado de forma simple: definición, por qué importa y en qué casos conviene usarlo.</p>
+    </section>
+
+    <section>
+      <h2>Pasos rápidos</h2>
+      <ol>
+        <li>Entiende el objetivo de {{ core }}.</li>
+        <li>Prepara lo mínimo necesario.</li>
+        <li>Sigue un flujo en 3 pasos.</li>
+        <li>Evita errores comunes.</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Pros y contras</h2>
+      <ul>
+        <li><strong>Pros:</strong> rápido, aplicable, escalable.</li>
+        <li><strong>Contras:</strong> requiere práctica y criterio.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Preguntas frecuentes</h2>
+      <details><summary>¿Funciona para principiantes?</summary><p>Sí, si sigues un plan sencillo y consistente.</p></details>
+      <details><summary>¿Necesito herramientas pagas?</summary><p>No, puedes empezar con recursos gratuitos.</p></details>
+    </section>
+
+    {% if related %}
+    <section>
+      <h3>Relacionado</h3>
+      <ul class="related">
+      {% for r in related %}
+        <li><a href="{{ r.href }}">{{ r.title }}</a></li>
+      {% endfor %}
+      </ul>
+    </section>
+    {% endif %}
+  </article>
+{% endblock %}
