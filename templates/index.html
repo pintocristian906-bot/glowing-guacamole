@@ -2,7 +2,7 @@
 {% block content %}
   <h1>{{ site_name }}</h1>
   <p class="muted">Explora nuestros recursos. Usa el buscador para filtrar.</p>
-  <div class="grid">
+  <div class="grid {{ layout_variant }}">
   {% for page in pages %}
     {% if not query or query|lower in page.title|lower %}
       <a class="card" href="{{ page.href }}">

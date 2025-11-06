@@ -4,6 +4,8 @@
     <h1>{{ title }}</h1>
     <p class="muted">{{ published_human }}</p>
 
+    {% if enable_toc %}{% include "partials/toc.html" %}{% endif %}
+
     <section>
       <h2>¿Qué es {{ core }}?</h2>
       <p>{{ core }} explicado de forma simple: definición, por qué importa y en qué casos conviene usarlo.</p>

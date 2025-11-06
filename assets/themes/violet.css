@@ -1,0 +1,28 @@
+:root{--bg:#0b0c10;--fg:#e5e7eb;--muted:#9ca3af;--card:#111217;--acc:#c084fc;--pri:#a78bfa}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,Segoe UI,Roboto,Arial}
+.wrap{max-width:1024px;margin:0 auto;padding:16px}
+.header,.footer{display:flex;gap:12px;align-items:center;justify-content:space-between}
+.brand{text-decoration:none;color:var(--fg);font-weight:800;letter-spacing:.3px}
+.nav a,.btn{color:var(--fg);text-decoration:none;margin-right:12px;opacity:.9}
+.nav a:hover,.btn:hover{opacity:1}
+.muted{color:var(--muted)}
+.search input{background:#0f1014;border:1px solid #23242a;color:var(--fg);padding:8px 10px;border-radius:10px;min-width:220px}
+.grid{display:grid;gap:16px;margin:16px 0}
+.grid.grid-3{grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+.grid.grid-2{grid-template-columns:repeat(auto-fill,minmax(340px,1fr))}
+.grid.compact{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+.card{display:block;background:var(--card);padding:16px;border-radius:16px;text-decoration:none;color:var(--fg);border:1px solid #1c1d22;transition:transform .15s ease, border-color .15s}
+.card:hover{border-color:var(--acc);transform:translateY(-2px)}
+.article{background:var(--card);padding:16px;border-radius:16px;border:1px solid #1c1d22}
+.related{padding-left:16px}
+h1,h2,h3{line-height:1.25}
+ol,ul{padding-left:20px}
+details{background:#0f1014;border:1px solid #23242a;border-radius:10px;padding:8px 12px;margin:8px 0}
+summary{cursor:pointer}
+.hero{background:linear-gradient(90deg,var(--pri),transparent);border-bottom:1px solid #1c1d22;margin-bottom:12px}
+.hero-inner{max-width:1024px;margin:0 auto;padding:24px 16px}
+.hero-title{margin:0}
+.hero-sub{margin:.25rem 0 0;color:var(--muted)}
+.to-top{position:fixed;right:16px;bottom:16px;background:var(--pri);color:#000;padding:10px 12px;border-radius:12px;text-decoration:none;border:1px solid #0005}
+.toc{background:#0f1014;border:1px solid #23242a;border-radius:10px;padding:12px;margin:12px 0}
+.toc ul{list-style:disc;padding-left:20px;margin:8px 0 0}
